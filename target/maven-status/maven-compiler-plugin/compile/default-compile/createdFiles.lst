@@ -1,0 +1,5 @@
+com/notme6000/teleportbind/TeleportBindPlugin.class
+com/notme6000/teleportbind/listeners/PlayerInteractListener.class
+com/notme6000/teleportbind/listeners/CraftItemListener.class
+com/notme6000/teleportbind/managers/ItemManager.class
+com/notme6000/teleportbind/managers/RecipeManager.class

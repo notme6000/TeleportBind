@@ -1,0 +1,33 @@
+# TeleportBind Plugin Configuration
+
+# Cooldown settings (in seconds)
+cooldown:
+  teleport-bind: 300
+  global-cooldown: 60
+
+# Recipe settings
+recipe:
+  enabled: true
+  # Permission required to craft
+  permission-required: true
+
+# Item settings
+item:
+  display-name: "&dTeleport Bind &7[&6{creator}&7]"
+  lore:
+    - "&7Right-click to summon &6{creator}"
+    - "&7to your location"
+    - ""
+    - "&eSingle use item"
+  enchantment-effect: true
+  custom-model-data: 10001
+
+# Message settings
+messages:
+  no-permission: "&cYou don't have permission to use this!"
+  cooldown-active: "&cYou must wait &6{time}&c seconds before using another teleport bind!"
+  creator-offline: "&cThe creator of this bind is currently offline!"
+  teleport-success: "&aYou have been summoned by &6{player}&a!"
+  teleport-summoned: "&aYou have summoned &6{creator}&a to your location!"
+  item-received: "&aYou have crafted a Teleport Bind!"
+  invalid-item: "&cThis teleport bind is invalid!"

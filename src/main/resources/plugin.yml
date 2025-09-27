@@ -1,0 +1,18 @@
+name: TeleportBindPlugin
+version: '1.0.0'
+main: com.notme6000.teleportbind.TeleportBindPlugin
+api-version: '1.21'
+description: Adds teleportation bind items that allow players to summon each other
+author: notme6000 
+website: https://notme6000.github.io
+
+permissions:
+  teleportbind.craft:
+    description: Allows crafting teleport binds
+    default: true
+  teleportbind.use:
+    description: Allows using teleport binds
+    default: true
+  teleportbind.bypass:
+    description: Bypass teleport bind cooldowns and restrictions
+    default: op
