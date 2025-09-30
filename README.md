@@ -16,7 +16,7 @@ A Minecraft Paper plugin for version 1.21.8 that adds craftable teleportation bi
 
 Craft a teleport bind using this pattern in a crafting table:
 
-
+![Teleport Bind Crafting Recipe](images/crafting.png)
 
 ## Usage
 
